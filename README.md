@@ -92,9 +92,20 @@ Block description and pin assignment: [`hardware/README.md`](hardware/README.md)
 
 ## License
 
-© 2025 Marvin Ramm. Free for **non-commercial** use with attribution:
+The HPFC is **source-available** for noncommercial use:
 
-- Firmware (`firmware/`): [PolyForm Noncommercial 1.0.0](LICENSE)
-- Hardware and documentation: [CC BY-NC 4.0](hardware/LICENSE)
+| Part | License |
+|---|---|
+| Firmware (`firmware/`) | [PolyForm Noncommercial 1.0.0](LICENSE) |
+| Hardware and documentation | [CC BY-NC 4.0](hardware/LICENSE) |
 
-Credit "HPFC by Marvin Ramm" with a link to this repository. **Selling boards, kits or products based on the HPFC needs my agreement**, e.g. with a share of the profit – contact marvin@ramm-eng.de. Details are in [LICENSING.md](LICENSING.md).
+| | |
+|---|---|
+| ✅ Private use: building it for yourself, your home, your workshop or your hobby projects | free, with **attribution**: credit "HPFC by Marvin Ramm" with a link to this repository |
+| ✅ Use in schools, universities, non-profit organisations and for personal research | free, with attribution |
+| ✅ Publishing modified versions | free, under the same terms and with attribution |
+| 💼 **Commercial use** (selling boards, kits, PCBs or devices, use in a product, paid service or company project) | **only with my prior agreement**, e.g. with a share of the profit. Contact marvin@ramm-eng.de |
+
+Details and the exact attribution text are in [LICENSING.md](LICENSING.md).
+
+Copyright © 2025 Marvin Ramm
